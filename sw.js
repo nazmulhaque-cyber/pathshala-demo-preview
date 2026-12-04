@@ -19,11 +19,11 @@
  * (dev); the production file in dist/ always has real values.
  */
 
-const CACHE_VERSION = 'v2-1289b35a';
+const CACHE_VERSION = 'v2-447dac21';
 const CACHE_NAME = `pathshala-${CACHE_VERSION}`;
 
 // Filled in at build time with the hashed bundle filenames.
-const PRECACHE_ASSETS = ['./assets/index-CllhMx9c.css', './assets/index-CuWpkXIG.js'];
+const PRECACHE_ASSETS = ['./assets/index-DW1gG5iW.js', './assets/index-e1DYlEQE.css'];
 
 const APP_SHELL = [
   './',
